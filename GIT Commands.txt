@@ -1,0 +1,12 @@
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:MuhammadTalha-cyber/DashBoard.git
+git push -u origin main
+
+
+
+git remote -v
+
+git remote set-url origin https://github.com/MuhammadTalha-cyber/color.git
